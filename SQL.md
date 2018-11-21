@@ -19,3 +19,8 @@ DROP INDEX - 删除索引
 
 ### 关键词 DISTINCT 用于返回唯一不同的值。
 SELECT DISTINCT 列名称 FROM 表名称
+
+### WHERE 子句
+如需有条件地从表中选取数据，可将 WHERE 子句添加到 SELECT 语句。
+SELECT 列名称 FROM 表名称 WHERE 列 运算符 值
+$$SELECT * FROM Persons WHERE City='Beijing'$$
