@@ -23,4 +23,13 @@ SELECT DISTINCT 列名称 FROM 表名称
 ### WHERE 子句
 如需有条件地从表中选取数据，可将 WHERE 子句添加到 SELECT 语句。
 SELECT 列名称 FROM 表名称 WHERE 列 运算符 值
-$$SELECT * FROM Persons WHERE City='Beijing'$$
+`SELECT * FROM Persons WHERE City='Beijing'`
+|操作符|描述|
+|=	|等于|
+|<>	|不等于|
+|>	|大于|
+|<	|小于|
+|>=	|大于等于|
+|<=	|小于等于|
+|BETWEEN	|在某个范围内|
+|LIKE	|搜索某种模式|
